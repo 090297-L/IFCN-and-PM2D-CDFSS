@@ -12,7 +12,9 @@ IFCN: Interactive Fore-Background Cognition Network for Precision Manufacturing 
 
 # PM2D-CDFSS Dataset
 
-The PM2D-CDFSS dataset can be publicly available at [Google drive](https://drive.google.com/file/d/19ro45hrNubiOWlolgCTRM6a-Qc3VeM_2/view?usp=drive_link).
+The PM2D-CDFSS dataset can be publicly available at [Google drive](https://drive.google.com/file/d/1rWpbmt5uRtChalpgiUecacQdN-jBXr_L/view?usp=sharing).
+
+The Mvtec dataset for CDFSS can be publicly available at [Google drive](https://drive.google.com/file/d/127V9nipSlC5mWHyilXJVhtd9LLbcqhae/view?usp=sharing).
 
 <div align=center>
   
