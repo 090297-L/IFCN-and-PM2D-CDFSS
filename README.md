@@ -12,12 +12,25 @@ IFCN: Interactive Fore-Background Cognition Network for Precision Manufacturing 
 
 # PM2D-CDFSS Dataset
 
-We are actively communicating with the data provider units to strive for the early de-identification of all the data, and then we will upload the complete dataset.
-
-The PM2D-CDFSS dataset (part) can be publicly available at [Google drive](https://drive.google.com/file/d/19ro45hrNubiOWlolgCTRM6a-Qc3VeM_2/view?usp=drive_link).
+The PM2D-CDFSS dataset can be publicly available at [Google drive](https://drive.google.com/file/d/19ro45hrNubiOWlolgCTRM6a-Qc3VeM_2/view?usp=drive_link).
 
 <div align=center>
   
 <img src="https://github.com/090297-L/IFCN-and-PM2D-CDFSS/blob/main/images/PM2D-CDFSS.png" width="1500px"> 
 
 </div>
+
+## Cite
+
+'''
+@ARTICLE{11717598,
+  author={Li, Haoyuan and Duan, Jianing and An, Bang and Bai, Chunyi and Guo, Bingyang and Yu, Ruiyun},
+  journal={IEEE Transactions on Circuits and Systems for Video Technology}, 
+  title={IFCN: Interactive Fore-Background Cognition Network for Precision Manufacturing Cross-Domain Few-Shot Defect Segmentation}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Modeling;Aluminum;Manufacturing;Modules (abstract algebra);Educational institutions;Steel;Few shot learning;Printing;Defect detection;Information age;Precision manufacturing;defect segmentation;cross domain;few-shot;segment anything model (SAM)},
+  doi={10.1109/TCSVT.2026.3734073}}
+'''
