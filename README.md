@@ -22,7 +22,7 @@ The PM2D-CDFSS dataset can be publicly available at [Google drive](https://drive
 
 ## Cite
 
-'''
+```
 @ARTICLE{11717598,
   author={Li, Haoyuan and Duan, Jianing and An, Bang and Bai, Chunyi and Guo, Bingyang and Yu, Ruiyun},
   journal={IEEE Transactions on Circuits and Systems for Video Technology}, 
@@ -33,4 +33,4 @@ The PM2D-CDFSS dataset can be publicly available at [Google drive](https://drive
   pages={1-1},
   keywords={Modeling;Aluminum;Manufacturing;Modules (abstract algebra);Educational institutions;Steel;Few shot learning;Printing;Defect detection;Information age;Precision manufacturing;defect segmentation;cross domain;few-shot;segment anything model (SAM)},
   doi={10.1109/TCSVT.2026.3734073}}
-'''
+```
